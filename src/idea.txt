@@ -1,0 +1,40 @@
+start: gather herbs
+once herbs unlocked: sell herbs
+once gold unlocked: buy alchemy set
+once alchemy set: draw water; craft potion ("vegetable soup")
+
+
+research spirit (alcohol)
+research spirit (necromancy)
+research spirit (elemental spirit)
+
+
+variety of paths for automation that don't overlap.
+like golemancy for manual labor,
+summon fire elementals as a construction material for some kind of furnace
+
+
+todo: "items" that increase resource caps or give resource per second
+buy potion shelf - increase potion cap
+sell potion for gold (replaces sell herbs)
+herb garden - gain herbs per second
+water elemental - gain water per second
+
+
+3 types of items:
+    currency/ingredients - usually visible
+     - subtype: usually invisible "unlocks", like the "alchemy set" above
+    automation - usually invisible, adds item/s
+    cap - usually invisible, adds resource cap
+
+ideas for "types of magic"
+alchemy (start)
+summoning (req. alchemy)
+necromancy (req. alchemy, maybe early summoning)
+enchanting (req. alchemy)
+maybe some kind of herbology/gardening unlocked early
+
+
+story: waif needs money
+become self-employed gathering herbs 
+learn to make them into potions
